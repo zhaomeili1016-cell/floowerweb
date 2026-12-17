@@ -1,5 +1,5 @@
 export const LOCAL_PUBLIC_SITE_ORIGIN = "http://127.0.0.1:4321";
-export const PRODUCTION_PUBLIC_SITE_ORIGIN = "https://floowerweb.zhaomeili1016.workers.dev";
+export const PRODUCTION_PUBLIC_SITE_ORIGIN = "https://www.everstemliving.com";
 
 export function resolvePublicSiteOrigin(
   configured: string | undefined,
