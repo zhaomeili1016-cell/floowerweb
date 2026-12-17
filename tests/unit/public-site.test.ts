@@ -21,7 +21,7 @@ describe("public site origin", () => {
   });
 
   it("uses the deployed Worker origin when runtime configuration is unavailable and loopback during local development", () => {
-    expect(resolvePublicSiteOrigin(undefined, { allowLocalDefault: false })).toBe("https://floowerweb.zhaomeili1016.workers.dev");
+    expect(resolvePublicSiteOrigin(undefined, { allowLocalDefault: false })).toBe("https://www.everstemliving.com");
     expect(resolvePublicSiteOrigin(undefined, { allowLocalDefault: true })).toBe("http://127.0.0.1:4321");
   });
 });
